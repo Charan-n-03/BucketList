@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import { AppProvider, useApp } from './context/AppContext';
 import { useTheme } from './context/ThemeContext';
+import { usePageSEO } from './hooks/usePageSEO';
 import { LiquidBackground } from './components/common/LiquidBackground';
 import { Header } from './components/navigation/Header';
 import { SidebarNav } from './components/navigation/SidebarNav';
@@ -28,7 +29,8 @@ function RouteLoader() {
 
 function AppShell() {
   const { themeConfig } = useTheme();
-  const { openNewItemModal, setIsAIAssistantOpen, celebrationTick } = useApp();
+  const { appConfig, openNewItemModal, setIsAIAssistantOpen, celebrationTick } = useApp();
+  usePageSEO(appConfig?.appName);
 
   const sidebarPos = themeConfig.layout?.sidebarPosition || 'top';
 

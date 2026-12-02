@@ -1,0 +1,18 @@
+{
+  "name": "BucketList AI — Smart Life Planner & Bucket List App",
+  "short_name": "BucketList AI",
+  "description": "A customizable, local-first AI-powered bucket list and personal life planner with Liquid Glass UI, handwritten scribble completion, and OpenRouter smart prioritization.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030303",
+  "theme_color": "#030303",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

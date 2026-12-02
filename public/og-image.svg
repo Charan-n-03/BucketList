@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow1" cx="25%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#868686" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#030303" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#3f8a1d" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#030303" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#030303" />
+  <rect width="1200" height="630" fill="url(#glow1)" />
+  <rect width="1200" height="630" fill="url(#glow2)" />
+  <rect x="80" y="95" width="1040" height="440" rx="28" fill="rgba(20,20,20,0.78)" stroke="rgba(255,255,255,0.14)" stroke-width="2" />
+  <rect x="130" y="145" width="68" height="68" rx="18" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+  <path d="M164 159l4.2 11.6L180 175l-11.8 4.4L164 191l-4.2-11.6L148 175l11.8-4.4z" fill="#ffffff" />
+  <text x="220" y="191" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="44" font-weight="700">BucketList AI</text>
+  <text x="130" y="276" fill="rgba(255,255,255,0.92)" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="600">AI-Powered Liquid Glass Bucket List &amp; Life Planner</text>
+  <text x="130" y="332" fill="rgba(255,255,255,0.62)" font-family="Inter, system-ui, sans-serif" font-size="24">Capture life goals • Handwritten scribble completion • Smart OpenRouter prioritization • 100% Local-First</text>
+  <rect x="130" y="402" width="210" height="48" rx="24" fill="#ffffff" />
+  <text x="235" y="433" text-anchor="middle" fill="#000000" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="600">Plan Your Life</text>
+  <rect x="360" y="402" width="240" height="48" rx="24" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)" />
+  <text x="480" y="433" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="500">11 Liquid Themes</text>
+  <rect x="620" y="402" width="250" height="48" rx="24" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)" />
+  <text x="745" y="433" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="500">Zero Backend Required</text>
+</svg>
