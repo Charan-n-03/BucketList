@@ -1,0 +1,83 @@
+:root {
+  /* Default Smoked Obsidian Noir Palette (Cinejoy-inspired) */
+  --bg-primary: #030303;
+  --bg-secondary: #141414;
+  --theme-global-accentA: #868686;
+  --accent-color: #868686;
+  --accent-soft: rgba(134, 134, 134, 0.18);
+  --accent-contrast: #000000;
+  --cta-bg: #ffffff;
+  --cta-text: #000000;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.72);
+  --text-muted: rgba(255, 255, 255, 0.58);
+  --border-rgb: 255, 255, 255;
+  --border-subtle-rgb: 255, 255, 255;
+  --surface-rgb: 20, 20, 20;
+
+  /* Glass controls */
+  --glass-bg-opacity: 0.6;
+  --glass-surface-opacity: 0.45;
+  --glass-blur: 20px;
+  --glass-brightness: 1;
+  --glass-border-opacity: 0.08;
+  --shadow-intensity: 0.35;
+
+  /* Layout & Geometry */
+  --radius-base: 20px;
+  --radius-sm: 10px;
+  --radius-lg: 24px;
+  --spacing-base: 24px;
+
+  /* Typography */
+  --font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-size-base: 15px;
+  --font-weight-base: 400;
+  --line-height-base: 1.5;
+  --letter-spacing-base: 0em;
+
+  /* Buttons & Completion */
+  --btn-color: #ffffff;
+  --btn-radius: 9999px;
+  --checkbox-color: #3f8a1d;
+  --scribble-color: #f87171;
+  --scribble-thickness: 2.6px;
+
+  /* Semantic */
+  --success: #3f8a1d;
+  --warning: #f59e0b;
+  --danger: #f87171;
+  --info: #38bdf8;
+}
+
+[data-theme='light'] {
+  --bg-primary: #eef2f9;
+  --bg-secondary: #ffffff;
+  --theme-global-accentA: #3b82f6;
+  --accent-color: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.14);
+  --accent-contrast: #ffffff;
+  --cta-bg: #0f172a;
+  --cta-text: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border-rgb: 15, 23, 42;
+  --border-subtle-rgb: 15, 23, 42;
+  --surface-rgb: 255, 255, 255;
+  --danger: #ef4444;
+  --success: #10b981;
+}
+
+[data-theme='dark'] {
+  --bg-primary: #030303;
+  --bg-secondary: #141414;
+  --cta-bg: #ffffff;
+  --cta-text: #000000;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.72);
+  --text-muted: rgba(255, 255, 255, 0.58);
+  --border-rgb: 255, 255, 255;
+  --border-subtle-rgb: 255, 255, 255;
+  --surface-rgb: 20, 20, 20;
+}
